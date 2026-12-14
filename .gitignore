@@ -1,0 +1,15 @@
+node_modules/
+src/client/node_modules/
+src/client/dist/
+src/server/target/
+build/
+release/
+work/
+outputs/
+*.log
+.DS_Store
+.idea/
+*.iml
+src/desktop/resources/payload.zip
+src/desktop/obj/
+src/desktop/bin/

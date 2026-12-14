@@ -1,0 +1,17 @@
+{
+  "name": "douban-now-playing-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "豆瓣正在热映电影桌面端工具，Vue 3 + Java 17 + WebView2",
+  "author": "杨梦旭",
+  "license": "MIT",
+  "scripts": {
+    "client:build": "node scripts/build-client.mjs",
+    "server:build": "node scripts/build-server.mjs",
+    "runtime:copy": "node scripts/copy-runtime.mjs",
+    "payload:pack": "node scripts/pack-payload.mjs",
+    "build": "node scripts/build-client.mjs && node scripts/build-server.mjs && node scripts/copy-runtime.mjs && node scripts/pack-payload.mjs",
+    "desktop:build": "node scripts/build-desktop.mjs",
+    "dist": "node scripts/build-client.mjs && node scripts/build-server.mjs && node scripts/copy-runtime.mjs && node scripts/pack-payload.mjs && node scripts/build-desktop.mjs"
+  }
+}
